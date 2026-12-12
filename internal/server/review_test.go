@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 // A finished test can be reviewed: every question comes back with its prompt,

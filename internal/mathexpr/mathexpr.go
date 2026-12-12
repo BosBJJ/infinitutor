@@ -13,7 +13,7 @@ import (
 	"strings"
 	"unicode"
 
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 type nodeKind int

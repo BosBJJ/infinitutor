@@ -2,7 +2,7 @@ package glossary
 
 // Words for the sequences and conic sections topics.
 
-import "aleks-math-trainer/internal/mathfmt"
+import "github.com/BosBJJ/infinitutor/internal/mathfmt"
 
 func init() {
 	sub := func(s string) string { return "<sub>" + s + "</sub>" }

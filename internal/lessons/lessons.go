@@ -5,9 +5,9 @@
 package lessons
 
 import (
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/glossary"
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/glossary"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 // Lesson is one topic's teaching text.

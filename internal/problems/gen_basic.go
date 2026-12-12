@@ -13,9 +13,9 @@ import (
 	"strconv"
 	"strings"
 
-	"aleks-math-trainer/internal/figures"
-	"aleks-math-trainer/internal/glossary"
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/figures"
+	"github.com/BosBJJ/infinitutor/internal/glossary"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 func randInt(r *rand.Rand, lo, hi int) int { return lo + r.IntN(hi-lo+1) }

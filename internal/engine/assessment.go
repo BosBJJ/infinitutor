@@ -8,8 +8,8 @@ import (
 	"math/rand/v2"
 	"time"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 const (

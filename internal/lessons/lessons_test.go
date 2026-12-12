@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/glossary"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/glossary"
 )
 
 func TestEveryTopicHasALesson(t *testing.T) {

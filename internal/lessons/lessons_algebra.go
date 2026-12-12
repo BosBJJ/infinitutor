@@ -3,9 +3,9 @@ package lessons
 // Lessons for Lines & Systems, Polynomials & Rational Expressions, and Quadratics.
 
 import (
-	"aleks-math-trainer/internal/figures"
-	"aleks-math-trainer/internal/glossary"
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/figures"
+	"github.com/BosBJJ/infinitutor/internal/glossary"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 func init() {

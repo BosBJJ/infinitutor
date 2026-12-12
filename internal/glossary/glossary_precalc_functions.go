@@ -3,7 +3,7 @@ package glossary
 // Words for the precalc function topics: inequalities solved with sign
 // charts, piecewise functions, and graphs of polynomial and rational functions.
 
-import "aleks-math-trainer/internal/mathfmt"
+import "github.com/BosBJJ/infinitutor/internal/mathfmt"
 
 func init() {
 	x := mathfmt.VarHTML("x")

@@ -6,7 +6,7 @@ package glossary
 import (
 	"strings"
 
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 // Entry is one glossary word and its definition.

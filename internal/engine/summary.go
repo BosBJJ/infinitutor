@@ -6,10 +6,10 @@ import (
 	"math"
 	"time"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/lessons"
-	"aleks-math-trainer/internal/problems"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/lessons"
+	"github.com/BosBJJ/infinitutor/internal/problems"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 // ProblemView is a problem as the student sees it: no answer or solution.

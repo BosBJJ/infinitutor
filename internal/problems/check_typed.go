@@ -11,8 +11,8 @@ import (
 	"sort"
 	"strings"
 
-	"aleks-math-trainer/internal/mathexpr"
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/mathexpr"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 const (

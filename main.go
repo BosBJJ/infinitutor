@@ -10,8 +10,8 @@ import (
 	"log"
 	"net/http"
 
-	"aleks-math-trainer/internal/server"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/server"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 func main() {

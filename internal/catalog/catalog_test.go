@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"aleks-math-trainer/internal/problems"
+	"github.com/BosBJJ/infinitutor/internal/problems"
 )
 
 // Every generator, for many seeds, must produce a well-formed problem whose

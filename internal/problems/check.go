@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"strings"
 
-	"aleks-math-trainer/internal/mathexpr"
-	"aleks-math-trainer/internal/mathfmt"
+	"github.com/BosBJJ/infinitutor/internal/mathexpr"
+	"github.com/BosBJJ/infinitutor/internal/mathfmt"
 )
 
 // AnswerKind says what sort of answer a problem expects and how it is graded.

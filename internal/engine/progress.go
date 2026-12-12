@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"time"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 // Progress is everything the Progress page shows for a profile.

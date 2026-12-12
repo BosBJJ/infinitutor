@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/problems"
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/problems"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 func TestAssessmentTerminatesAndScores(t *testing.T) {

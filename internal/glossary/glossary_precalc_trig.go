@@ -3,7 +3,7 @@ package glossary
 // Words for trig graphs, inverse trig, trig equations and the laws of sines
 // and cosines.
 
-import "aleks-math-trainer/internal/mathfmt"
+import "github.com/BosBJJ/infinitutor/internal/mathfmt"
 
 func init() {
 	x, y := mathfmt.VarHTML("x"), mathfmt.VarHTML("y")

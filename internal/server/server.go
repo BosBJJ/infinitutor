@@ -13,14 +13,14 @@ import (
 	"strings"
 	"time"
 
-	"aleks-math-trainer/internal/catalog"
-	"aleks-math-trainer/internal/engine"
-	"aleks-math-trainer/internal/glossary"
-	"aleks-math-trainer/internal/lessons"
-	"aleks-math-trainer/internal/mathexpr"
-	"aleks-math-trainer/internal/problems"
-	"aleks-math-trainer/internal/store"
-	"aleks-math-trainer/internal/web"
+	"github.com/BosBJJ/infinitutor/internal/catalog"
+	"github.com/BosBJJ/infinitutor/internal/engine"
+	"github.com/BosBJJ/infinitutor/internal/glossary"
+	"github.com/BosBJJ/infinitutor/internal/lessons"
+	"github.com/BosBJJ/infinitutor/internal/mathexpr"
+	"github.com/BosBJJ/infinitutor/internal/problems"
+	"github.com/BosBJJ/infinitutor/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/web"
 )
 
 // Server answers the app's HTTP requests using one shared store.

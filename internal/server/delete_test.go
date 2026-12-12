@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"aleks-math-trainer/internal/store"
+	"github.com/BosBJJ/infinitutor/internal/store"
 )
 
 func TestDeleteUserRemovesProfileForGood(t *testing.T) {

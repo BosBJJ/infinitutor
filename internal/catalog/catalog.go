@@ -7,7 +7,7 @@ import (
 	"math/rand/v2"
 	"sort"
 
-	"aleks-math-trainer/internal/problems"
+	"github.com/BosBJJ/infinitutor/internal/problems"
 )
 
 // Area is a group of related topics, such as Quadratics, with its chart color.
