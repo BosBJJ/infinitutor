@@ -137,7 +137,7 @@ async function renderWelcome() {
       <p>Take an adaptive assessment to find out what you already know, then learn the topics you're ready for — one step at a time, with worked explanations.</p>
     </section>
     <div class="features">
-      <div class="card"><b>1. Adaptive assessment</b><span>Up to 30 questions, like ALEKS. Each answer tells us about related topics, so you never grind through material you already know.</span></div>
+      <div class="card"><b>1. Adaptive assessment</b><span>Up to 30 questions. Each answer tells us about related topics, so you never grind through material you already know.</span></div>
       <div class="card"><b>2. Learn what you're ready for</b><span>Topics unlock as you master their prerequisites. Answer 3 in a row to master a topic.</span></div>
       <div class="card"><b>3. Review to keep it</b><span>Review mode re-checks mastered topics. Miss one and it returns to your learning list.</span></div>
     </div>
@@ -638,7 +638,7 @@ const keypads = {
 const keyLabel = k => ({ "sqrt(": "√", "<=": "≤", ">=": "≥", "!=": "≠", "inf": "∞", " U ": "∪", " or ": "or" })[k] || k;
 
 // problemHTML renders the problem and its typed-answer box (every answer is
-// typed, as on ALEKS), with a keypad and a live preview where they help.
+// typed), with a keypad and a live preview where they help.
 function problemHTML(p) {
   const keys = keypads[p.kind] || [];
   return `<div class="prompt">${p.prompt}</div>

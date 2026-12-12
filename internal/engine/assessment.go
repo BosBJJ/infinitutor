@@ -13,7 +13,7 @@ import (
 )
 
 const (
-	assessmentMaxQuestions = 30  // most questions in one assessment, confirming questions included (ALEKS also stops at 30)
+	assessmentMaxQuestions = 30  // most questions in one assessment, confirming questions included 
 	knownThreshold         = 0.5 // belief above this counts as known; a topic never pinned down stays unknown
 	beliefInferredKnown    = 0.9 // belief for prerequisites of a correctly answered topic
 	beliefInferredUnknown  = 0.1 // belief for topics that depend on a missed topic
@@ -67,8 +67,8 @@ var openingTopics = []string{"order_ops", "frac_addsub", "exp_rules", "lin_eq_mu
 // operations builds on 1, Solving quadratics by factoring on 7.
 func difficulty(id string) int { return len(catalog.Ancestors[id]) }
 
-// nextAssessmentTopic picks the next topic to ask about, the way ALEKS feels
-// to a student: start easy, go harder after a right answer and easier after
+// nextAssessmentTopic picks the next topic to ask about, 
+// start easy, go harder after a right answer and easier after
 // a miss. Among the topics in that direction it takes the most informative
 // one: the uncertain topic that best splits the remaining uncertain topics
 // between its prerequisites (confirmed if answered correctly) and its
@@ -229,8 +229,8 @@ func UpdateBelief(s *store.AssessmentSession, topic string, correct, guessable b
 	}
 }
 
-// fillUnaskedGaps decides the topics the assessment never reached, the way
-// ALEKS extrapolates from a strong result: if the student got nearly
+// fillUnaskedGaps decides the topics the assessment never reached, the
+// assessment extrapolates from a strong result: if the student got nearly
 // everything right, an untested topic whose prerequisites are all known is
 // assumed known too. Topics below a miss were already ruled out, and a weak
 // or guessing student gets nothing from this.

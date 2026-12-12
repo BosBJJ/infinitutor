@@ -92,7 +92,7 @@ func GenFuncEval(r *rand.Rand) Problem {
 	return fractionAnswer(p, val, true)
 }
 
-// funcEvalFromGraph is the ALEKS-style version of evaluating a function: the
+// funcEvalFromGraph is the graph-based version of evaluating a function: the
 // rule isn't given, only its graph, and f(k) is read off it.
 func funcEvalFromGraph(r *rand.Rand) Problem {
 	graph := newBrokenLineGraph(r)

@@ -1,7 +1,7 @@
 # Infinitutor
 
 An adaptive web app for learning math and preparing for university math
-placement assessments. It's inspired by ALEKS-style knowledge-space learning:
+placement assessments. It's inspired by knowledge-space learning:
 an adaptive assessment maps what you know, and learning mode then teaches only
 the topics you're ready for.
 
@@ -45,7 +45,7 @@ procedural generator, so problems never run out, and every problem comes with
 a step-by-step worked solution.
 
 **Placement assessment** (`internal/engine/assessment.go`). At most 30
-questions, like ALEKS. It starts easy, on one of a few early topics picked at
+questions. It starts easy, on one of a few early topics picked at
 random (order of operations, fractions, exponent rules, multi-step equations,
 slope, percents). After a right answer the next question is harder, and after a
 miss it's easier, where "harder" means a topic that builds on more topics.
@@ -142,7 +142,7 @@ not assessment answers.
 miss sends the topic back to your learning list, like a knowledge check.
 
 **Answer checking** (`internal/problems/check.go`, `check_typed.go`,
-`internal/mathexpr`). Every answer is typed, as on ALEKS; there is no
+`internal/mathexpr`). Every answer is typed; there is no
 multiple choice. Answers are parsed as math. The checker accepts:
 
 - fractions, mixed numbers, `sqrt()`, `pi`
