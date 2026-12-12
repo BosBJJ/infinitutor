@@ -1,0 +1,21 @@
+/data/
+/bin/
+/aleks-math-trainer
+/infinitutor
+/math-trainer
+/*.exe
+
+# Local configuration, private data, and generated artifacts
+/.claude/
+/.idea/
+/.vscode/
+.env
+.env.*
+!.env.example
+*.ncbackup
+*.log
+*.test
+*.prof
+coverage.out
+.DS_Store
+Thumbs.db

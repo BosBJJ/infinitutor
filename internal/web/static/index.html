@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infinitutor</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233557d4'/><text x='16' y='24' font-size='24' text-anchor='middle' fill='white' font-family='serif'>∞</text></svg>">
+  <script>
+    // Pick the theme before the page draws, so dark mode never flashes white:
+    // the saved choice if there is one, otherwise the device's setting.
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">∞</span>
+      <span class="brand-name">Infini<b>tutor</b></span>
+    </a>
+    <div class="topbar-right">
+      <nav id="nav"></nav>
+      <button type="button" id="themeBtn" class="theme-btn"></button>
+    </div>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <footer class="foot">
+    Practice tool inspired by adaptive placement assessments. Scores and course suggestions are illustrative — check your university's own placement cutoffs.
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
