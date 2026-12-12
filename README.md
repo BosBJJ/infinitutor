@@ -8,6 +8,49 @@ the topics you're ready for.
 Go backend (standard library only, no dependencies) with a vanilla JS frontend
 embedded in the binary.
 
+![Infinitutor Dashboard](screenshots/dashboard.png)
+
+## Screenshots
+
+### Adaptive Assessment
+Identify existing knowledge and learning gaps through
+an adaptive mathematics assessment.
+
+![Assessment](screenshots/assessment.png)
+
+### Prerequisite-Based Learning
+Topics unlock as students master prerequisite concepts,
+creating a personalized learning path.
+
+![Topic Mastery](screenshots/topic-mastery.png)
+
+### Interactive Lessons
+Learn mathematical concepts through vocabulary definitions,
+conceptual explanations, and common mistake warnings.
+
+![Lesson](screenshots/lesson.png)
+
+### Step-by-Step Worked Examples
+Reveal individual solution steps or view complete explanations
+before attempting generated practice problems.
+
+![Worked Example](screenshots/worked-example.png)
+
+![Explanation](screenshots/explanation.png)
+
+### Progress Tracking
+Track mastery, practice accuracy, learning streaks,
+activity history, and personalized learning goals.
+
+![Progress](screenshots/progress.png)
+
+### Course Readiness
+Identify knowledge gaps and track readiness for mathematics
+courses ranging from Beginning Algebra to Calculus I.
+
+![Course Readiness](screenshots/course-readiness.png)
+
+
 ## Run
 
 ```bash
@@ -22,7 +65,7 @@ go run . -addr 127.0.0.1:9000 -data /path/to/store.json
 
 Data is saved to `data/store.json` by default (created on first use).
 
-To build a single binary: `go build -o math-trainer .`
+To build a single binary: `go build -o infinitutor .`
 
 ## Test
 
